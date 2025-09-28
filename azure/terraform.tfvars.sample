@@ -1,0 +1,3 @@
+rg_name = "nombre del recurso."
+subscription_id  = "subscription_id de azure"
+region = "region de azure "

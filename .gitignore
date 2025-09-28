@@ -1,6 +1,8 @@
 # Local .terraform directories
 .terraform/
-
+virtualBox/virtualbox.box
+virtualBox/*.box
+virtualBo/vagrant.box
 # .tfstate files
 *.tfstate
 *.tfstate.*
